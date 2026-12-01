@@ -1,0 +1,78 @@
+{
+  "developers": [
+    {
+      "id": "dev-001",
+      "uid": "REDACTED_UID",
+      "email": "contact@spootify.app",
+      "displayName": "Irfan Ul Islam",
+      "username": "irfan",
+      "role": "Lead Developer & System Architect",
+      "verifiedAt": "2026-10-25T00:00:00Z",
+      "verifiedBadgeId": "verified_developer",
+      "secondaryBadges": ["verified_user", "vip_early_supporter"],
+      "isActive": true
+    },
+    {
+      "id": "dev-002",
+      "uid": "spootify_dev_admin",
+      "email": "admin@spootify.app",
+      "displayName": "Spootify System Engineer",
+      "username": "spootify_admin",
+      "role": "Core Infrastructure Engineer",
+      "verifiedAt": "2026-10-25T00:00:00Z",
+      "verifiedBadgeId": "verified_developer",
+      "secondaryBadges": ["verified_user"],
+      "isActive": true
+    }
+  ],
+  "users": [
+    {
+      "id": "user-v-001",
+      "uid": "REDACTED_UID",
+      "email": "contact@spootify.app",
+      "displayName": "Irfan Ul Islam",
+      "username": "irfan",
+      "verifiedAt": "2026-10-25T00:00:00Z",
+      "verifiedBadgeId": "verified_developer",
+      "tier": "verified_developer_account",
+      "verificationMethod": "Google Cloud Identity & System Owner Auth",
+      "isActive": true
+    },
+    {
+      "id": "user-v-002",
+      "uid": "usr_hifi_listener_01",
+      "email": "listener@spootify.app",
+      "displayName": "Hi-Fi Studio Listener",
+      "username": "audiophile_prime",
+      "verifiedAt": "2026-10-28T12:00:00Z",
+      "verifiedBadgeId": "verified_user",
+      "tier": "verified_listener",
+      "verificationMethod": "Google OAuth Identity Verification",
+      "isActive": true
+    },
+    {
+      "id": "user-v-003",
+      "uid": "usr_artist_bluejeans",
+      "email": "bluejeans@artists.spootify.app",
+      "displayName": "Blue Jeans",
+      "username": "bluejeans_bd",
+      "verifiedAt": "2026-10-30T10:00:00Z",
+      "verifiedBadgeId": "verified_artist",
+      "tier": "verified_artist",
+      "verificationMethod": "Official Music Publishing Label Authorization",
+      "isActive": true
+    },
+    {
+      "id": "user-v-004",
+      "uid": "usr_artist_hridoykhan",
+      "email": "hridoykhan@artists.spootify.app",
+      "displayName": "Hridoy Khan",
+      "username": "hridoykhan",
+      "verifiedAt": "2026-10-30T10:00:00Z",
+      "verifiedBadgeId": "verified_artist",
+      "tier": "verified_artist",
+      "verificationMethod": "Official Music Publishing Label Authorization",
+      "isActive": true
+    }
+  ]
+}

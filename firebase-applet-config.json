@@ -1,0 +1,13 @@
+{
+  "projectId": "spootify-v2",
+  "appId": "1:1060855415308:web:2cda4b04ad2e94995c6429",
+  "apiKey": "AIzaSyC_CHPT8UqqMdTkCXZ58q756MosV6WG8RE",
+  "authDomain": "spootify.firebaseapp.com",
+  "firestoreDatabaseId": "ai-studio-spootifyhifimusi-53b1893c-6171-42dc-9edf-e4112912ce04",
+  "databaseURL": "https://spootify-v2-default-rtdb.firebaseio.com",
+  "storageBucket": "spootify-v2.firebasestorage.app",
+  "messagingSenderId": "1060855415308",
+  "measurementId": "G-X0SRZTQDFD",
+  "oAuthClientId": "1060855415308-r6v5eimcn3isem9sg18977he037j1bf9.apps.googleusercontent.com",
+  "recaptchaSiteKey": ""
+}

@@ -1,0 +1,19 @@
+﻿{
+    "version":  "3.7.9",
+    "versionCode":  379,
+    "minSupportedVersion":  "3.0.0",
+    "releaseDate":  "2026-11-29",
+    "apkUrl":  "https://spootify.web.app/downloads/spootify-android.bin",
+    "downloadUrl":  "https://spootify.web.app/downloads/spootify-android.bin",
+    "directApkUrl":  "https://spootify.web.app/downloads/Spootify.apk",
+    "apkFileName":  "Spootify.apk",
+    "fileSizeBytes":  17465932,
+    "formattedSize":  "16.7 MB",
+    "packageName":  "com.spootify.music",
+    "mandatory":  false,
+    "releaseNotes":  [
+                         "Fixed offline song downloads on Android APK with fast 4x parallel chunked native downloader and disk-backed transfer (eliminates timeouts and Base64 OOM on full-length tracks)",
+                         "Added CORS-enabled Audius Discovery CDN fallback, extra JioSaavn mirror \u0026 bitrate fallbacks (320 -\u003e 160 -\u003e 96 kbps), and multi-format YouTube audio extraction",
+                         "Download now reuses the active playing stream directly and removes stale-cache blockers"
+                     ]
+}

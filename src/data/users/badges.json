@@ -1,0 +1,81 @@
+{
+  "badges": [
+    {
+      "id": "verified_developer",
+      "name": "Verified Developer",
+      "shortLabel": "Dev",
+      "category": "developer",
+      "description": "Official Spootify System Developer & Core Engineer with verified administrative and codebase deployment credentials.",
+      "icon": "code",
+      "color": "#1ed760",
+      "gradient": "from-emerald-400 via-green-500 to-teal-500",
+      "textColor": "#000000",
+      "borderColor": "#1ed760",
+      "glowColor": "rgba(30, 215, 96, 0.4)",
+      "tier": "system_developer",
+      "perks": [
+        "Core Audio Engine & Firebase Deploy Access",
+        "Developer Verified Checkmark across Spootify",
+        "Infinite Lossless Audio Bitrate Access",
+        "Beta Algorithm Tuning Access"
+      ]
+    },
+    {
+      "id": "verified_user",
+      "name": "Verified Listener",
+      "shortLabel": "Verified",
+      "category": "user",
+      "description": "Verified authentic Spootify account holder with verified Google Identity and high-fidelity streaming privileges.",
+      "icon": "badge-check",
+      "color": "#38bdf8",
+      "gradient": "from-sky-400 via-blue-500 to-indigo-500",
+      "textColor": "#ffffff",
+      "borderColor": "#38bdf8",
+      "glowColor": "rgba(56, 189, 248, 0.4)",
+      "tier": "verified_listener",
+      "perks": [
+        "Verified Account Blue Checkmark",
+        "Cloud Sync Priority Across Unlimited Devices",
+        "Lossless FLAC & 320kbps Audio Streaming",
+        "Collaborative Jam Hosting Privileges"
+      ]
+    },
+    {
+      "id": "verified_artist",
+      "name": "Verified Artist",
+      "shortLabel": "Artist",
+      "category": "creator",
+      "description": "Recognized and authenticated music creator with verified public discography on Spootify.",
+      "icon": "music",
+      "color": "#f59e0b",
+      "gradient": "from-amber-400 via-yellow-500 to-orange-500",
+      "textColor": "#000000",
+      "borderColor": "#f59e0b",
+      "glowColor": "rgba(245, 158, 11, 0.4)",
+      "tier": "verified_artist",
+      "perks": [
+        "Official Artist Gold Checkmark",
+        "Custom Track Upload & Lyrics Sync Management",
+        "Artist Canvas Mode Publishing"
+      ]
+    },
+    {
+      "id": "vip_early_supporter",
+      "name": "Early Pioneer",
+      "shortLabel": "VIP",
+      "category": "user",
+      "description": "Original alpha tester and early adopter of Spootify 2.0 platform.",
+      "icon": "sparkles",
+      "color": "#a855f7",
+      "gradient": "from-purple-400 via-fuchsia-500 to-pink-500",
+      "textColor": "#ffffff",
+      "borderColor": "#a855f7",
+      "glowColor": "rgba(168, 85, 247, 0.4)",
+      "tier": "vip_supporter",
+      "perks": [
+        "Early Pioneer Purple Badge",
+        "Priority Connect Stream Synchronization"
+      ]
+    }
+  ]
+}

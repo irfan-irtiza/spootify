@@ -1,0 +1,93 @@
+{
+  "users": [
+    {
+      "id": "user-001",
+      "uid": "REDACTED_UID",
+      "email": "contact@spootify.app",
+      "displayName": "Irfan Ul Islam",
+      "username": "irfan",
+      "role": "developer",
+      "avatarUrl": "https://lh3.googleusercontent.com/a/ACg8ocI6LNvUjloAhfDbq5dWV7ngX7Bz5nZkgUYISxGcmEOzQFvM5YNK=s96-c",
+      "bio": "Creator & Lead Developer of Spootify 2.0. Audiophile streaming & real-time sync.",
+      "isVerified": true,
+      "badgeIds": ["verified_developer", "verified_user", "vip_early_supporter"],
+      "joinedAt": "2026-10-25T00:00:00Z",
+      "country": "BD",
+      "stats": {
+        "likedSongsCount": 8,
+        "playlistsCreated": 2,
+        "hoursStreamed": 142
+      }
+    },
+    {
+      "id": "user-002",
+      "uid": "spootify_dev_admin",
+      "email": "admin@spootify.app",
+      "displayName": "Spootify System Engineer",
+      "username": "spootify_admin",
+      "role": "developer",
+      "avatarUrl": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80",
+      "bio": "Spootify Core Engineering & Cloud Delivery.",
+      "isVerified": true,
+      "badgeIds": ["verified_developer", "verified_user"],
+      "joinedAt": "2026-10-25T00:00:00Z",
+      "country": "US"
+    },
+    {
+      "id": "user-003",
+      "uid": "usr_hifi_listener_01",
+      "email": "listener@spootify.app",
+      "displayName": "Hi-Fi Studio Listener",
+      "username": "audiophile_prime",
+      "role": "user",
+      "avatarUrl": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=200&auto=format&fit=crop&q=80",
+      "bio": "FLAC & studio master music connoisseur.",
+      "isVerified": true,
+      "badgeIds": ["verified_user"],
+      "joinedAt": "2026-10-28T12:00:00Z",
+      "country": "GB"
+    },
+    {
+      "id": "user-004",
+      "uid": "usr_artist_bluejeans",
+      "email": "bluejeans@artists.spootify.app",
+      "displayName": "Blue Jeans",
+      "username": "bluejeans_bd",
+      "role": "creator",
+      "avatarUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/4e/c5/ca/4ec5ca4d-ee02-7d6a-4ab7-a8c3e47a424e/artwork.jpg/600x600bb.jpg",
+      "bio": "Alternative Bengali Rock band. Creators of 'Kodom' and 'Bondhu'.",
+      "isVerified": true,
+      "badgeIds": ["verified_artist", "verified_user"],
+      "joinedAt": "2026-10-30T10:00:00Z",
+      "country": "BD"
+    },
+    {
+      "id": "user-005",
+      "uid": "usr_artist_hridoykhan",
+      "email": "hridoykhan@artists.spootify.app",
+      "displayName": "Hridoy Khan",
+      "username": "hridoykhan",
+      "role": "creator",
+      "avatarUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4f/1b/79/4f1b7930-aa09-5373-561f-40792bf5e69e/198588094563.jpg/600x600bb.jpg",
+      "bio": "Singer, composer & music producer. Performer of 'Bolna Tui Bolna'.",
+      "isVerified": true,
+      "badgeIds": ["verified_artist", "verified_user"],
+      "joinedAt": "2026-10-30T10:00:00Z",
+      "country": "BD"
+    },
+    {
+      "id": "user-006",
+      "uid": "usr_guest_01",
+      "email": "guest@spootify.app",
+      "displayName": "Guest Listener",
+      "username": "guest_listener",
+      "role": "user",
+      "avatarUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&auto=format&fit=crop&q=80",
+      "bio": "Exploring music on Spootify.",
+      "isVerified": false,
+      "badgeIds": [],
+      "joinedAt": "2026-10-31T08:00:00Z",
+      "country": "US"
+    }
+  ]
+}
